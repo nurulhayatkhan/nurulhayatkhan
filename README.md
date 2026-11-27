@@ -37,7 +37,7 @@ Open to opportunities · Willing to relocate · Authorized to work in the Europe
 
 ### 🌐 Portfolio Website
 - Bilingual (EN/IT) site with an animated network background, timelines and an embedded CV
-- Live at [nurulhayatkhan.com](https://nurulhayatkhan.com)
+- Live at(https://nurulhayatkhan.com)
 
 ## 📊 Results at Work
 - **95% SLA compliance** and **+50% customer satisfaction** as IT Service Desk Engineer (Microland, client Crown Holdings)
