@@ -1,6 +1,6 @@
 Hey there, I'm Nurul Hayat Khan
 
-Economics graduate | Data, AI & Customer Success | Rome, Italy
+Economics and Business graduate | Data, AI & Customer Success | Rome, Italy
 Turning data into decisions and supporting customers in four languages.
 Open to opportunities · Willing to relocate · Authorized to work in the European Union
 
